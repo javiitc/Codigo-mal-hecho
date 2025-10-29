@@ -13,9 +13,11 @@ public class Main {
         System.out.println Accedes a la c...a de M... || MYF || IN. AESP || BIOM...
         else if NF <13
         print Puedes acceder a enf, crmlog, I- in, vt, drc,...
-        else if 0 5
+        else if equals 5
             println acc a ing
                 else
                     si no vl, hacia a..
+
+        //Es mas facil de lo que parece xd
     }
 }
