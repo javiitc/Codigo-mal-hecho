@@ -1,4 +1,4 @@
-public class Main {
+/* public class Main {
     static void main() {
 
         int nfb = 8,76 m = 8,2 c = 6
@@ -6,7 +6,7 @@ public class Main {
         INT ntfg = "Nueve";
         String asg opt sl == mt, q, f
         float = mt, 8, q == 9, f == 8..5
-        20%8 20%9 = nAsgOptSl
+        20%8 20%9 = npAsgOtSl
         int nf = mB + 10%9 + AsgOptSl
 
         if NF equals > 13
@@ -21,3 +21,5 @@ public class Main {
         //Es mas facil de lo que parece xd
     }
 }
+
+*/
